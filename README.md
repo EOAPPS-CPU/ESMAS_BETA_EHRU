@@ -1,2 +1,1 @@
-# ESMAS_BETA_EHR
-EHR UI BETa
+
